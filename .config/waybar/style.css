@@ -9,7 +9,7 @@ window#waybar {
 .modules-left {
     background-color: #181616;
     border-radius: 20px;
-    margin: 4px 4px 0 4px;
+    margin: 8px 8px 0 8px;
     padding: 0 10px 0 10px;
     border: 2px solid;
     border-color: #a292a3;
@@ -18,7 +18,7 @@ window#waybar {
 .modules-right {
     background-color: #181616;
     border-radius: 20px;
-    margin: 4px 4px 0 4px;
+    margin: 8px 8px 0 8px;
     padding: 0 10px 0 10px;
     border: 2px solid;
     border-color: #a292a3;
