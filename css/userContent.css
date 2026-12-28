@@ -1,0 +1,298 @@
+@-moz-document url-prefix("about:") {
+  body {
+    background-color: #181616 !important; /* dragonBlack3 */
+    color: #c5c9c5 !important; /* dragonWhite */
+  }
+  
+  button[selected] {
+    background-color: #8992a7 !important;
+  }
+
+  button:hover {
+    background-color: #a292a3 !important; /* dragonTeal */
+  }
+  
+  * {
+
+    /* blue */
+    --color-blue-0: #949fb5 !important; /* dragonTeal */
+    --color-blue-10: #949fb5 !important; /* dragonTeal */
+    --color-blue-20: #949fb5 !important; /* dragonTeal */
+    --color-blue-30: #8ba4b0 !important; /* dragonBlue2 */
+    --color-blue-40: #8ba4b0 !important; /* dragonBlue2 */
+    --color-blue-50: #8ba4b0 !important; /* dragonBlue2 */
+    --color-blue-60: #658594 !important; /* dragonBlue */
+    --color-blue-70: #658594 !important; /* dragonBlue */
+    --color-blue-80: #223249 !important; /* waveBlue1 */
+    --color-blue-90: #223249 !important; /* waveBlue1 */
+    --color-blue-100: #223249 !important; /* waveBlue1 */
+    --color-blue-110: #223249 !important; /* waveBlue1 */
+
+    /* cyan */
+    --color-cyan-0: #8ea4a2 !important; /* dragonAqua */
+    --color-cyan-10: #8ea4a2 !important; /* dragonAqua */
+    --color-cyan-20: #8ea4a2 !important; /* dragonAqua */
+    --color-cyan-30: #8ea4a2 !important; /* dragonAqua */
+    --color-cyan-40: #8ea4a2 !important; /* dragonAqua */
+    --color-cyan-50: #8ea4a2 !important; /* dragonAqua */
+    --color-cyan-60: #6a9589 !important; /* waveAqua1 */
+    --color-cyan-70: #6a9589 !important; /* waveAqua1 */
+    --color-cyan-80: #2d4f67 !important; /* waveBlue2 */
+    --color-cyan-90: #2d4f67 !important; /* waveBlue2 */
+
+    /* green */
+    --color-green-0: #87a987 !important; /* dragonGreen */
+    --color-green-10: #87a987 !important; /* dragonGreen */
+    --color-green-20: #87a987 !important; /* dragonGreen */
+    --color-green-30: #8a9a7b !important; /* dragonGreen2 */
+    --color-green-40: #8a9a7b !important; /* dragonGreen2 */
+    --color-green-50: #8a9a7b !important; /* dragonGreen2 */
+    --color-green-60: #76946a !important; /* autumnGreen */
+    --color-green-70: #76946a !important; /* autumnGreen */
+    --color-green-80: #2b3328 !important; /* winterGreen */
+    --color-green-90: #2b3328 !important; /* winterGreen */
+
+    /* orange */
+    --color-orange-0: #b98d7b !important; /* dragonOrange2 */
+    --color-orange-10: #b98d7b !important; /* dragonOrange2 */
+    --color-orange-20: #b98d7b !important; /* dragonOrange2 */
+    --color-orange-30: #b6927b !important; /* dragonOrange */
+    --color-orange-40: #b6927b !important; /* dragonOrange */
+    --color-orange-50: #b6927b !important; /* dragonOrange */
+    --color-orange-60: #938056 !important; /* boatYellow1 */
+    --color-orange-70: #938056 !important; /* boatYellow1 */
+    --color-orange-80: #49443c !important; /* winterYellow */
+    --color-orange-90: #49443c !important; /* winterYellow */
+
+    /* pink */
+    --color-pink-0: #a292a3 !important; /* dragonPink */
+    --color-pink-10: #a292a3 !important; /* dragonPink */
+    --color-pink-20: #a292a3 !important; /* dragonPink */
+    --color-pink-30: #a292a3 !important; /* dragonPink */
+    --color-pink-40: #a292a3 !important; /* dragonPink */
+    --color-pink-50: #a292a3 !important; /* dragonPink */
+    --color-pink-60: #c4746e !important; /* dragonRed */
+    --color-pink-70: #c4746e !important; /* dragonRed */
+    --color-pink-80: #43242b !important; /* winterRed */
+    --color-pink-90: #43242b !important; /* winterRed */
+
+    /* purple */
+    --color-purple-0: #a292a3 !important; /* dragonPink */
+    --color-purple-10: #a292a3 !important; /* dragonPink */
+    --color-purple-20: #a292a3 !important; /* dragonPink */
+    --color-purple-30: #a292a3 !important; /* dragonPink */
+    --color-purple-40: #a292a3 !important; /* dragonPink */
+    --color-purple-50: #a292a3 !important; /* dragonPink */
+    --color-purple-60: #8992a7 !important; /* dragonViolet */
+    --color-purple-70: #8992a7 !important; /* dragonViolet */
+    --color-purple-80: #252535 !important; /* winterBlue */
+    --color-purple-90: #252535 !important; /* winterBlue */
+    --color-purple-100: #252535 !important; /* winterBlue */
+
+    /* red */
+    --color-red-0: #c4746e !important; /* dragonRed */
+    --color-red-10: #c4746e !important; /* dragonRed */
+    --color-red-20: #c4746e !important; /* dragonRed */
+    --color-red-30: #c4746e !important; /* dragonRed */
+    --color-red-40: #c4746e !important; /* dragonRed */
+    --color-red-50: #c4746e !important; /* dragonRed */
+    --color-red-60: #c34043 !important; /* autumnRed */
+    --color-red-70: #c34043 !important; /* autumnRed */
+    --color-red-80: #43242b !important; /* winterRed */
+    --color-red-90: #43242b !important; /* winterRed */
+
+    /* violet */
+    --color-violet-0: #8992a7 !important; /* dragonViolet */
+    --color-violet-10: #8992a7 !important; /* dragonViolet */
+    --color-violet-20: #8992a7 !important; /* dragonViolet */
+    --color-violet-30: #8992a7 !important; /* dragonViolet */
+    --color-violet-40: #8992a7 !important; /* dragonViolet */
+    --color-violet-50: #8992a7 !important; /* dragonViolet */
+    --color-violet-60: #658594 !important; /* dragonBlue */
+    --color-violet-70: #658594 !important; /* dragonBlue */
+    --color-violet-80: #252535 !important; /* winterBlue */
+    --color-violet-90: #252535 !important; /* winterBlue */
+    --color-violet-100: #252535 !important; /* winterBlue */
+    --color-violet-110: #252535 !important; /* winterBlue */
+
+    /* yellow */
+    --color-yellow-0: #c4b28a !important; /* dragonYellow */
+    --color-yellow-10: #c4b28a !important; /* dragonYellow */
+    --color-yellow-20: #c4b28a !important; /* dragonYellow */
+    --color-yellow-30: #c4b28a !important; /* dragonYellow */
+    --color-yellow-40: #c4b28a !important; /* dragonYellow */
+    --color-yellow-50: #c4b28a !important; /* dragonYellow */
+    --color-yellow-60: #938056 !important; /* boatYellow1 */
+    --color-yellow-70: #938056 !important; /* boatYellow1 */
+    --color-yellow-80: #49443c !important; /* winterYellow */
+    --color-yellow-90: #49443c !important; /* winterYellow */
+    --color-yellow-100: #49443c !important; /* winterYellow */
+
+    /* violet desaturated */
+    --color-violet-desaturated-0: #c5c9c5 !important; /* dragonWhite */
+    --color-violet-desaturated-10: #c5c9c5 !important; /* dragonWhite */
+    --color-violet-desaturated-20: #c5c9c5 !important; /* dragonWhite */
+    --color-violet-desaturated-30: #a6a69c !important; /* dragonGray */
+    --color-violet-desaturated-40: #8992a7 !important; /* dragonViolet */
+    --color-violet-desaturated-50: #8992a7 !important; /* dragonViolet */
+    --color-violet-desaturated-60: #625e5a !important; /* dragonBlack6 */
+    --color-violet-desaturated-70: #393836 !important; /* dragonBlack5 */
+    --color-violet-desaturated-80: #282727 !important; /* dragonBlack4 */
+    --color-violet-desaturated-90: #1d1c19 !important; /* dragonBlack2 */
+
+    /* gray */
+    --color-gray-0: #c5c9c5 !important; /* dragonWhite */
+    --color-gray-05: #c5c9c5 !important; /* dragonWhite */
+    --color-gray-10: #c5c9c5 !important; /* dragonWhite */
+    --color-gray-15: #c5c9c5 !important; /* dragonWhite */
+    --color-gray-20: #c5c9c5 !important; /* dragonWhite */
+    --color-gray-25: #a6a69c !important; /* dragonGray */
+    --color-gray-30: #a6a69c !important; /* dragonGray */
+    --color-gray-35: #9e9b93 !important; /* dragonGray2 */
+    --color-gray-40: #7a8382 !important; /* dragonGray3 */
+    --color-gray-45: #7a8382 !important; /* dragonGray3 */
+    --color-gray-50: #737c73 !important; /* dragonAsh */
+    --color-gray-55: #625e5a !important; /* dragonBlack6 */
+    --color-gray-60: #393836 !important; /* dragonBlack5 */
+    --color-gray-65: #393836 !important; /* dragonBlack5 */
+    --color-gray-70: #282727 !important; /* dragonBlack4 */
+    --color-gray-75: #282727 !important; /* dragonBlack4 */
+    --color-gray-80: #1d1c19 !important; /* dragonBlack2 */
+    --color-gray-85: #181616 !important; /* dragonBlack3 */
+    --color-gray-90: #12120f !important; /* dragonBlack1 */
+    --color-gray-100: #0d0c0c !important; /* dragonBlack0 */
+
+    /* black and white */
+    --color-black: #0d0c0c !important; /* dragonBlack0 */
+    --color-white: #c5c9c5 !important; /* dragonWhite */
+    --color-black-alpha-10: rgb(13 12 12 / 10%) !important; /* dragonBlack0 */
+    --color-black-alpha-20: rgb(13 12 12 / 20%) !important; /* dragonBlack0 */
+    --color-black-alpha-30: rgb(13 12 12 / 30%) !important; /* dragonBlack0 */
+    --color-black-alpha-40: rgb(13 12 12 / 40%) !important; /* dragonBlack0 */
+    --color-black-alpha-50: rgb(13 12 12 / 50%) !important; /* dragonBlack0 */
+    --color-black-alpha-60: rgb(13 12 12 / 60%) !important; /* dragonBlack0 */
+    --color-black-alpha-70: rgb(13 12 12 / 70%) !important; /* dragonBlack0 */
+    --color-black-alpha-80: rgb(13 12 12 / 80%) !important; /* dragonBlack0 */
+    --color-black-alpha-90: rgb(13 12 12 / 90%) !important; /* dragonBlack0 */
+    --color-white-alpha-10: rgb(197 201 197 / 10%) !important; /* dragonWhite */
+    --color-white-alpha-20: rgb(197 201 197 / 20%) !important; /* dragonWhite */
+    --color-white-alpha-30: rgb(197 201 197 / 30%) !important; /* dragonWhite */
+    --color-white-alpha-40: rgb(197 201 197 / 40%) !important; /* dragonWhite */
+    --color-white-alpha-50: rgb(197 201 197 / 50%) !important; /* dragonWhite */
+    --color-white-alpha-60: rgb(197 201 197 / 60%) !important; /* dragonWhite */
+    --color-white-alpha-70: rgb(197 201 197 / 70%) !important; /* dragonWhite */
+    --color-white-alpha-80: rgb(197 201 197 / 80%) !important; /* dragonWhite */
+    --color-white-alpha-90: rgb(197 201 197 / 90%) !important; /* dragonWhite */
+  }
+
+  /* 2. Semantic colours. These are set on :root only, so that components
+        (primary buttons, ghost buttons and so on) can still override them. */
+  :root {
+    color-scheme: dark !important;
+
+    /* backgrounds */
+    --background-color-canvas: #181616 !important; /* dragonBlack3 */
+    --background-color-box: #282727 !important; /* dragonBlack4 */
+    --background-color-box-info: #393836 !important; /* dragonBlack5 */
+    --background-color-critical: #43242b !important; /* winterRed */
+    --background-color-information: #252535 !important; /* winterBlue */
+    --background-color-success: #2b3328 !important; /* winterGreen */
+    --background-color-warning: #49443c !important; /* winterYellow */
+    --background-color-list-item-hover: #223249 !important; /* waveBlue1 */
+    --background-color-overlay: rgb(13 12 12 / 60%) !important; /* dragonBlack0 */
+
+    /* text */
+    --text-color: #c5c9c5 !important; /* dragonWhite */
+    --text-color-error: #c4746e !important; /* dragonRed */
+    --text-color-list-item-hover: #c5c9c5 !important; /* dragonWhite */
+    --text-color-accent-primary-selected: #0d0c0c !important; /* dragonBlack0 */
+    --text-color-deemphasized: #a6a69c !important; /* dragonGray */
+    --text-color-disabled: #737c73 !important; /* dragonAsh */
+
+    /* accent and links */
+    --color-accent-primary: #949fb5 !important; /* dragonTeal */
+    --color-accent-primary-hover: #8ba4b0 !important; /* dragonBlue2 */
+    --color-accent-primary-active: #8ea4a2 !important; /* dragonAqua */
+    --color-accent-primary-selected: #949fb5 !important; /* dragonTeal */
+    --color-accent-attention: #87a987 !important; /* dragonGreen */
+    --link-color: #8ba4b0 !important; /* dragonBlue2 */
+    --link-color-hover: #8ea4a2 !important; /* dragonAqua */
+    --link-color-active: #949fb5 !important; /* dragonTeal */
+    --link-color-visited: #a292a3 !important; /* dragonPink */
+    --focus-outline-color: #949fb5 !important; /* dragonTeal */
+
+    /* borders */
+    --border-color: #625e5a !important; /* dragonBlack6 */
+    --border-color-deemphasized: #393836 !important; /* dragonBlack5 */
+    --border-color-interactive: #737c73 !important; /* dragonAsh */
+    --border-color-interactive-hover: #7a8382 !important; /* dragonGray3 */
+    --border-color-interactive-active: #a6a69c !important; /* dragonGray */
+    --border-color-interactive-disabled: #625e5a !important; /* dragonBlack6 */
+    --border-color-selected: #949fb5 !important; /* dragonTeal */
+    --border-color-error: #c4746e !important; /* dragonRed */
+    --card-border-color: #393836 !important; /* dragonBlack5 */
+
+    /* buttons */
+    --button-background-color: #393836 !important; /* dragonBlack5 */
+    --button-background-color-hover: #223249 !important; /* waveBlue1 */
+    --button-background-color-active: #2d4f67 !important; /* waveBlue2 */
+    --button-text-color: #c5c9c5 !important; /* dragonWhite */
+    --button-text-color-primary: #0d0c0c !important; /* dragonBlack0 */
+    --button-background-color-destructive: #c4746e !important; /* dragonRed */
+    --button-background-color-destructive-hover: #b98d7b !important; /* dragonOrange2 */
+    --button-background-color-destructive-active: #b6927b !important; /* dragonOrange */
+    --button-text-color-destructive: #0d0c0c !important; /* dragonBlack0 */
+    --button-background-color-muted: #282727 !important; /* dragonBlack4 */
+    --button-background-color-muted-hover: #393836 !important; /* dragonBlack5 */
+    --button-background-color-muted-active: #223249 !important; /* waveBlue1 */
+    --button-background-color-primary-disabled: #8992a7 !important; /* dragonViolet */
+
+    /* icons */
+    --icon-color: #c5c9c5 !important; /* dragonWhite */
+    --icon-color-accent-primary-desaturated: #8992a7 !important; /* dragonViolet */
+    --icon-color-critical: #c4746e !important; /* dragonRed */
+    --icon-color-information: #949fb5 !important; /* dragonTeal */
+    --icon-color-success: #87a987 !important; /* dragonGreen */
+    --icon-color-warning: #c4b28a !important; /* dragonYellow */
+
+    /* panels, popups and sidebar */
+    --panel-background-color: #282727 !important; /* dragonBlack4 */
+    --panel-text-color: #c5c9c5 !important; /* dragonWhite */
+    --panel-border-color: #625e5a !important; /* dragonBlack6 */
+    --popup-border-color: #625e5a !important; /* dragonBlack6 */
+    --sidebar-background-color: #12120f !important; /* dragonBlack1 */
+    --sidebar-text-color: #c5c9c5 !important; /* dragonWhite */
+    --info-bar-border-color: #393836 !important; /* dragonBlack5 */
+    --input-background-color: #1d1c19 !important; /* dragonBlack2 */
+
+    /* tables */
+    --table-background-color: #282727 !important; /* dragonBlack4 */
+    --table-row-background-color-alternate: #1d1c19 !important; /* dragonBlack2 */
+    --table-header-background-color: #223249 !important; /* waveBlue1 */
+    --table-header-text-color: #c5c9c5 !important; /* dragonWhite */
+
+    /* toolbar and toolbox */
+    --toolbar-background-color: #12120f !important; /* dragonBlack1 */
+    --toolbar-text-color: #c5c9c5 !important; /* dragonWhite */
+    --toolbar-field-background-color: #1d1c19 !important; /* dragonBlack2 */
+    --toolbar-field-background-color-focus: #282727 !important; /* dragonBlack4 */
+    --toolbar-field-text-color: #c5c9c5 !important; /* dragonWhite */
+    --toolbar-field-text-color-focus: #c5c9c5 !important; /* dragonWhite */
+    --toolbar-field-border-color: #393836 !important; /* dragonBlack5 */
+    --toolbox-background-color: #12120f !important; /* dragonBlack1 */
+    --toolbox-text-color: #c5c9c5 !important; /* dragonWhite */
+    --toolbarbutton-background-color-hover: #223249 !important; /* waveBlue1 */
+    --toolbarbutton-background-color-active: #2d4f67 !important; /* waveBlue2 */
+    --toolbarbutton-badge-background-color: #c4746e !important; /* dragonRed */
+    --toolbarbutton-icon-fill: #c5c9c5 !important; /* dragonWhite */
+    --toolbarbutton-icon-fill-attention: #949fb5 !important; /* dragonTeal */
+    --toolbox-background-gradient-leading: #252535 !important; /* winterBlue */
+    --toolbox-background-gradient-trailing: #49443c !important; /* winterYellow */
+
+    /* new tab and home */
+    --newtab-background-color: #181616 !important; /* dragonBlack3 */
+    --newtab-background-color-secondary: #282727 !important; /* dragonBlack4 */
+    --newtab-text-primary-color: #c5c9c5 !important; /* dragonWhite */
+    --newtab-primary-action-background: #949fb5 !important; /* dragonTeal */
+  }
+}

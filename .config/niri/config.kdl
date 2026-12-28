@@ -195,6 +195,22 @@ window-rule {
     default-window-height {proportion 0.5; }
 }
 
+window-rule {
+    match app-id="org.zotero.Zotero" title="New Collection"
+
+    open-floating true
+    default-column-width {proportion 0.135; }
+    default-window-height {proportion 0.15; }
+}
+
+window-rule {
+    match app-id="siril" title="Image Plate Solver"
+
+    open-floating true
+    default-column-width {proportion 0.3; }
+    default-window-height {proportion 0.3; }
+}
+
 
 // --------------------------------------------------------
 // Binds

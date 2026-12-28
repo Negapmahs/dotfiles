@@ -1,13 +1,15 @@
 {
     "workbench.colorTheme": "Kanagawa Dragon",
 
-    "editor.fontFamily": "'Mononoki Nerd Font Mono', monospace",
-
     "editor.unicodeHighlight.nonBasicASCII": false,
     
     "editor.wrappingIndent": "indent",
 
     "workbench.experimental.modernUI": false,
+
+    "editor.fontFamily": "'Mononoki Nerd Font Mono', 'Noto Sans Arabic', monospace",
+    
+    "editor.unicodeHighlight.ambiguousCharacters": false,
     
     // Treat LaTeX package (.sty) and class (.cls) files as LaTeX files.
     "files.associations": {
@@ -29,4 +31,12 @@
     // Disable equation previews in editor
     "latex-workshop.hover.preview.cursor.enabled": false,
     "latex-workshop.hover.preview.enabled": false,
+    "editor.wordWrap": "on",
+    "workbench.settings.applyToAllProfiles": [
+        "editor.fontFamily"
+    ],
+    "livePreview.customExternalBrowser": "Firefox",
+    "livePreview.serverRoot": "website",
+    "redhat.telemetry.enabled": false,
+    "workbench.startupEditor": "none",
 }

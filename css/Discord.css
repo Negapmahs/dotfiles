@@ -1,0 +1,89 @@
+:root {
+    --blurple-50: #949fb5;
+}
+
+.bg_Fd0FEH /* app bg */,
+.wrapper_5dqHTG /* sidebar bg */ {
+    background-color: #181616 !important;
+}
+
+.container_H5ozaj /* server sidebar */,
+.embedFull_XyW1ZT /* embed */,
+.inline /* inline code snippet */,
+.members_86es0b /* members list body */,
+.member_Iy0c7A /* members list user items */,
+.overlay_P1YEjQ /* profile pop-up menu items */,
+.file_-9z-XO /* attached files without a visual */,
+.textContainer_BOOBu- /* raw text file */,
+.footer_BOOBu- /* raw text file footer */,
+.container_SOY5H6 /* forum card items */,
+.cardHeightMeasure_fknPy8 /* guild invites */,
+.guildInviteContainer_fknPy8 /* guild invites */,
+.footerContent_fknPy8 /* guild invites */,
+.popout_j5xNzb /* forum hot posts popout menu */,
+.scroller_M3qk4j /* right-click menu */,
+.buttonsInner_SY_P2T /* message click menu */,
+.searchFilter_tknKcK /* search filter */,
+.container_g2fiji /* thread */,
+.banner_B_p0HC /* profile banner */,
+.content_4TfzT5 /* date before messages */,
+.scrollableContainer_2x8-Qn /* text box */,
+.container_dvN-MP /* settings container */,
+.sidebar_cR4ic2 /* settings sidebar */,
+.vc-card-base:not(.vc-special-card-special),
+.vc-addon-card,
+.defaultKeybindGroup_-wlZx4,
+.addGamePopout_HLMBUf,
+.selectDropdown_vWC4bk,
+.jumpToPresentBar_j9Vvzj {
+    background-color: #282727 !important;
+}
+
+.panels_pog62O /* profile popup */,
+.chatContent_z_gUBg /* Server chat */,
+.title_z_gUBg /* server chat header */,
+.container_g7esM5 /* member activity bubble */,
+.inner_P1YEjQ /* profile pop-up */,
+.list_BkGrJJ .content_tqapBM /* forum pages */,
+.container_ybUK7Z /* forum post header */,
+.container_HeWz1C /* forum post follow bar */,
+.container_BkGrJJ /* for the scrollbar but technically  it is the background of the forum */,
+.progressContainer_BFMMcK /* nitro progress bar */,
+.content_3Rvb29 /* settings content */,
+.contentHeader_3Rvb29 /* settings content header */,
+.headerContainer_Q7s_Rv /* activity privacy server search sticky header */,
+.wrapper_gFyPwI /* unloaded messages wrapper */,
+.wrapper_oITdBA /* unloaded messages containers */,
+.blob_oITdBA /* unloaded message */,
+.attachment_oITdBA /* unloaded message attachment */,
+.avatar_oITdBA /* unloaded avatar */ {
+    background-color: #393836 !important;
+}
+
+.defaultColor_MMUIw6 /* titles */,
+.content_tqapBM * /* content child text containers except username */
+:not( [style*="color"], [style*="color"] * ) /* skip coloured elements and their children*/,
+.container_SOY5H6 * /* forum card items */,
+.jumpToPresentBar_j9Vvzj *,
+.contentBody_3Rvb29 * /* settings menu */ {
+    color: #c5c9c5 !important;
+}
+
+.children_ybUK7Z::after /* thing after the chat room title */,
+.gradient_fknPy8 /* guild invites */,
+[data-testid="quest-bar-container"] /* quest thingy */ {
+    display: none;
+}
+
+[class*="tooltip_"] {
+    background-color: #282727 !important;
+    color: #c5c9c5 !important;
+}
+
+[class*="tooltip_"] [class*="tooltipContent_"] * {
+    color: #c5c9c5 !important;
+}
+
+[class*="tooltip_"] [class*="tooltipPointer_"] {
+    border-top-color: #282727 !important;
+}

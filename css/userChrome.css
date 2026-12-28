@@ -1,0 +1,87 @@
+:root {
+  --color-accent-primary: #a292a3 !important; /* dragonPink */
+}
+
+.titlebar-close,
+#appMenu-create-profile-button,
+.urlbarView,
+.searchmode-switcher {
+  display: none !important;
+}
+
+#nav-bar:-moz-window-inactive,
+#PersonalToolbar:-moz-window-inactive {
+  opacity: 1 !important;
+}
+
+slot[part="content"] { /* this is meant to target the #appmenu popup window, though it might reach further than that */
+  border: 2px solid #a292a3 !important; /* dragonPink */
+  border-radius: var(--urlbar-inner-border-radius) !important;
+  background-color: #282727 !important; /* dragonBlack4 */ /* this is for the things next to the bookmark editor popup separator 
+  but also apparently captures a lot of other popup menus as well */
+}
+
+.tab-content {
+  color: #c5c9c5 !important; /* dragonWhite */
+}
+
+.browser-toolbar,
+#sidebar-launcher-splitter,
+#sidebar-splitter,
+#browser,
+findbar,
+#editBMPanel_folderMenuList,
+#editBMPanel_foldersExpander,
+#editBookmarkPanelRemoveButton,
+#editBookmarkPanelDoneButton {
+  background-color: #181616 !important; /* dragonBlack3 */
+  color: #c5c9c5 !important; /* dragonWhite */
+}
+
+.urlbar-input-container,
+.findbar-textbox,
+.menupopup-arrowscrollbox,
+.panel-viewcontainer,
+#editBookmarkPanel > *,
+#ctrlTab-panel > * {
+  background-color: #282727 !important; /* dragonBlack4 */
+  color: #c5c9c5 !important; /* dragonWhite */
+}
+
+#urlbar[focused] > .urlbar-input-container,
+#editBMPanel_namePicker {
+  background-color: #393836 !important; /* dragonBlack5 */
+  color: #c5c9c5 !important; /* dragonWhite */
+}
+
+#urlbar[focused] > .urlbar-input-container {
+  outline: 2px solid #a292a3 !important; /* dragonPink */
+}
+
+#urlbar[focused] > .urlbar-background {
+    box-shadow: none !important;
+}
+
+.bookmark-item:hover,
+.panel-subview-body > .subviewbutton:hover,
+.tab-stack:hover > .tab-background,
+.tab-stack:has([selected]) > .tab-background {
+  background-color: #625e5a !important;
+}
+
+#ctrlTab-panel .ctrlTab-preview:focus > .ctrlTab-preview-inner,
+.menupopup-arrowscrollbox {
+  border: 2px solid #a292a3 !important; /* dragonPink */
+  border-radius: var(--urlbar-inner-border-radius) !important;
+}
+
+.panel-viewcontainer + .offscreen {
+  border: unset !important;
+}
+
+#PersonalToolbar .bookmark-item:hover > .toolbarbutton-text,
+#sidebar-container .tabbrowser-tab:hover .tab-text,
+.toolbar-menupopup .bookmark-item[_moz-menuactive="true"],
+#appMenu-popup .subviewbutton:hover {
+  color: #c3b18a !important; /* dragonYellow */
+}
